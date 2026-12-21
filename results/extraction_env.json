@@ -1,0 +1,21 @@
+{
+  "python": "3.11.18",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "packages": {
+    "mediapipe": "1.5.0",
+    "numpy": "2.4.6",
+    "opencv-python": "5.1.0.95",
+    "pandas": "3.0.6",
+    "tqdm": "4.70.2"
+  },
+  "config": {
+    "audit_csv": "/Users/disandu/Documents/Learning_Materials/University_Documents/FYP_Disandu/Project_Codebase/FYP-Sinhala-Sign-Language/results/ssl400_audit_clean.csv",
+    "raw_root": "/Users/disandu/Documents/Learning_Materials/University_Documents/FYP_Disandu/Project_Codebase/FYP-Sinhala-Sign-Language/data/raw/ssl400",
+    "out_dir": "/Users/disandu/Documents/Learning_Materials/University_Documents/FYP_Disandu/Project_Codebase/FYP-Sinhala-Sign-Language/data/landmarks/ssl400",
+    "target_frames": 32,
+    "include_iris": false,
+    "running_mode": "image",
+    "overwrite": false
+  }
+}
