@@ -1,5 +1,0 @@
-numpy<2
-opencv-python
-mediapipe
-notebook
-ipykernel
