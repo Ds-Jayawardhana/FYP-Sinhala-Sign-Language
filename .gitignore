@@ -228,6 +228,7 @@ data/
 *.avi
 *.mov
 *.zip
+*.csv
 *.tar.gz
 
 # Model checkpoints & experiment artifacts
