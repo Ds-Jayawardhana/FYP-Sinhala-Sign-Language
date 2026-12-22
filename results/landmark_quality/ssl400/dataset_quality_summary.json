@@ -1,0 +1,77 @@
+{
+  "total_videos": 4236,
+  "total_classes": 383,
+  "readable_feature_files": 4236,
+  "integrity_failures": 0,
+  "videos_with_hand_features": 4188,
+  "videos_without_hand_features": 48,
+  "valid_hand_coverage_percent": 98.87,
+  "status_counts": {
+    "ok": 4236
+  },
+  "quality_counts": {
+    "excellent": 1570,
+    "moderate": 1000,
+    "low": 827,
+    "good": 614,
+    "very_low": 177,
+    "no_hands": 48
+  },
+  "modality_statistics": {
+    "pose_coverage": {
+      "mean": 99.79,
+      "median": 100.0,
+      "minimum": 81.25,
+      "maximum": 100.0,
+      "standard_deviation": 0.84,
+      "zero_coverage_videos": 0,
+      "full_coverage_videos": 3952
+    },
+    "face_coverage": {
+      "mean": 99.56,
+      "median": 100.0,
+      "minimum": 46.88,
+      "maximum": 100.0,
+      "standard_deviation": 2.14,
+      "zero_coverage_videos": 0,
+      "full_coverage_videos": 3843
+    },
+    "left_hand_coverage": {
+      "mean": 50.4,
+      "median": 56.25,
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "standard_deviation": 39.43,
+      "zero_coverage_videos": 1090,
+      "full_coverage_videos": 854
+    },
+    "right_hand_coverage": {
+      "mean": 60.3,
+      "median": 59.38,
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "standard_deviation": 27.49,
+      "zero_coverage_videos": 135,
+      "full_coverage_videos": 492
+    },
+    "any_hand_coverage": {
+      "mean": 70.58,
+      "median": 75.0,
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "standard_deviation": 27.56,
+      "zero_coverage_videos": 48,
+      "full_coverage_videos": 1191
+    },
+    "both_hands_coverage": {
+      "mean": 40.12,
+      "median": 40.62,
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "standard_deviation": 35.15,
+      "zero_coverage_videos": 1255,
+      "full_coverage_videos": 271
+    }
+  },
+  "quality_measure": "Nonzero saved feature coverage; not original detector presence."
+}

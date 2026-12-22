@@ -1,0 +1,27 @@
+{
+  "elapsed_minutes": 0.24,
+  "audit_rows": 48,
+  "total_rows": 48,
+  "full_audit_selected": true,
+  "status_counts": {
+    "ok": 48
+  },
+  "quality_status_counts": {
+    "no_hands": 34,
+    "valid": 14
+  },
+  "valid_count": 14,
+  "failed_count": 34,
+  "valid_coverage_percent": 29.17,
+  "mean_hand_nonzero_ratio": 0.013,
+  "median_hand_nonzero_ratio": 0.0,
+  "error_count": 0,
+  "integrity": {
+    "checked_files": 48,
+    "missing_npy_count": 0,
+    "bad_shape_count": 0,
+    "non_finite_count": 0,
+    "unreadable_npy_count": 0,
+    "zero_hand_count": 34
+  }
+}
