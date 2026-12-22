@@ -1,0 +1,32 @@
+{
+  "elapsed_minutes": 27.84,
+  "total_rows": 4236,
+  "status_counts": {
+    "ok": 4231,
+    "skipped_existing": 5
+  },
+  "mean_hand_nonzero_ratio": 0.7024,
+  "median_hand_nonzero_ratio": 0.75,
+  "error_count": 0,
+  "integrity": {
+    "checked_files": 4236,
+    "missing_npy_count": 0,
+    "bad_shape_count": 0,
+    "non_finite_count": 0,
+    "zero_hand_count": 48,
+    "sample_bad_shape": [],
+    "sample_non_finite": [],
+    "sample_zero_hand": [
+      "Dataset - Original/Adjectives/Wrong/Wrong_009.mp4",
+      "Dataset - Original/Adjectives/Wrong/Wrong_013.mp4",
+      "Dataset - Original/Adjectives/Wrong/Wrong_014.mp4",
+      "Dataset - Original/Adjectives/Wrong/Wrong_015.mp4",
+      "Dataset - Original/Adjectives/Wrong/Wrong_017.mp4",
+      "Dataset - Original/Adjectives/Wrong/Wrong_019.mp4",
+      "Dataset - Original/Adjectives/Wrong/Wrong_020.mp4",
+      "Dataset - Original/Adverb/Again/Again_025.mp4",
+      "Dataset - Original/Adverb/Again/Again_026.mp4",
+      "Dataset - Original/Colors/Purple/Purple_008.mp4"
+    ]
+  }
+}
